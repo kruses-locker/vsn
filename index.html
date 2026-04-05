@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE DAILY EDGE | News Redefined</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Breaking News Ticker -->
+    <div class="breaking-ticker">
+        <div class="ticker-label">BREAKING</div>
+        <div class="ticker-content">
+            <div class="ticker-text">
+                Global Markets Rally Following AI Breakthrough • NASA Discovers Potential Habitable Exoplanet • Electric Aircraft Completes First Transatlantic Flight
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><span class="v">V</span><span class="s">S</span> <span class="news">NEWS</span></a>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#tech">Tech</a>
+                <a href="#politics">Politics</a>
+                <a href="#entertainment">Entertainment</a>
+                <a href="#sports">Sports</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Hero Image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content fade-in-up">
+                <span class="badge badge-breaking" style="background-color: var(--accent);">WELCOME</span>
+                <h1 class="hero-title">WELCOME TO VS NEWS: अगर हम कुछ भी बोलेंगे तो विवाद हो जाएगा .</h1>
+                <p class="hero-excerpt">bakloli on top with gang......</p>
+                <div class="hero-meta">
+                    <span><i class="fa-solid fa-rocket"></i> LAUNCH DAY</span>
+                    <span class="category-meta">ANNOUNCEMENT</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content (Grid + Sidebar) -->
+        <section class="main-content container">
+            
+            <div class="news-feed">
+                <div class="section-header">
+                    <h2>LATEST STORIES</h2>
+                    <div class="accent-line"></div>
+                </div>
+
+                <!-- News Grid dynamically loaded by JS -->
+                <div class="news-grid" id="news-grid">
+                    <!-- YouTube Short Embed -->
+                    <article class="news-card scroll-reveal" style="padding: 10px; background: #000;">
+                        <iframe width="100%" height="450" src="https://www.youtube.com/embed/I68FzLgeLzU?si=nJqyA2Sq6L6aq3gy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border-radius: 8px;"></iframe>
+                    </article>
+                    <!-- YouTube Short Embed 2 -->
+                    <article class="news-card scroll-reveal" style="padding: 10px; background: #000;">
+                        <iframe width="100%" height="450" src="https://www.youtube.com/embed/miMrxEzJBpo?si=uTLfYzlEOg7gl4Hs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border-radius: 8px;"></iframe>
+                    </article>
+                    <!-- YouTube Short Embed 3 -->
+                    <article class="news-card scroll-reveal" style="padding: 10px; background: #000;">
+                        <iframe width="100%" height="450" src="https://www.youtube.com/embed/gcUCsK5JdaY?si=yQKpFxEljggWiPGB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border-radius: 8px;"></iframe>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="section-header">
+                    <h2>TRENDING NOW</h2>
+                    <div class="accent-line"></div>
+                </div>
+                <div class="trending-list">
+                    <div class="trending-item scroll-reveal delay-1">
+                        <div class="trending-number">01</div>
+                        <div class="trending-info">
+                            <span class="trending-category">POLITICS</span>
+                            <h4>Legislative Overhaul Proposed for Autonomous Vehicles</h4>
+                        </div>
+                    </div>
+                    <div class="trending-item scroll-reveal delay-2">
+                        <div class="trending-number">02</div>
+                        <div class="trending-info">
+                            <span class="trending-category">SPORTS</span>
+                            <h4>Underdog Team Secures Historic Championship Victory</h4>
+                        </div>
+                    </div>
+                    <div class="trending-item scroll-reveal delay-3">
+                        <div class="trending-number">03</div>
+                        <div class="trending-info">
+                            <span class="trending-category">ENTERTAINMENT</span>
+                            <h4>Blockbuster Sequel Shatters Opening Weekend Records</h4>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section container">
+            <div class="section-header">
+                <h2>CATEGORIES</h2>
+                <div class="accent-line"></div>
+            </div>
+            <div class="categories-grid">
+                <a href="#tech" class="category-card scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Tech">
+                    <div class="overlay"></div>
+                    <h3>TECH</h3>
+                </a>
+                <a href="#politics" class="category-card scroll-reveal delay-1">
+                    <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Politics">
+                    <div class="overlay"></div>
+                    <h3>POLITICS</h3>
+                </a>
+                <a href="#entertainment" class="category-card scroll-reveal delay-2">
+                    <img src="https://images.unsplash.com/photo-1470229722913-7c090be5bc3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Entertainment">
+                    <div class="overlay"></div>
+                    <h3>ENTERTAINMENT</h3>
+                </a>
+                <a href="#sports" class="category-card scroll-reveal delay-3">
+                    <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sports">
+                    <div class="overlay"></div>
+                    <h3>SPORTS</h3>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="logo">
+                <a href="#"><span class="v">V</span><span class="s">S</span> <span class="news">NEWS</span></a>
+            </div>
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Privacy</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/vs_news_dotcom?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@VSnews-n2u" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="flash-text" style="color: #FF2D2D; font-weight: 600; margin-bottom: 8px;">Note: Web is in under development, wait for full development.</p>
+            <p>&copy; 2026 VS NEWS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
